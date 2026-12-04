@@ -2,12 +2,12 @@
  Images live in assets/images, assets/images/gallery, assets/poetry.
  Video: assets/video. Voice notes: assets/audio. Chats: assets/chats.
  Everything below is already wired to the real files in this project — just edit the words. */
-const CONFIG={her:'Nimra',nick:'Nimo',him:'Subhan',
+const CONFIG={her:'Nimra',nick:'bubo',him:'Subhan',
 
  /* ---- login : accepts the day you first met, typed either way ---- */
- user:'nimo',
+ user:'bubo',
  passwords:['10112021','11102021','1011','1110','10-11-2021','11-10-2021'],
- hint:'Hint: the day we first met — 10 November 2021 (numbers only, any order works)',
+ hint:'Hint: the day we first met — (numbers only, any order works)',
 
  /* ---- media ---- */
  music:'assets/audio/music.mp3',
